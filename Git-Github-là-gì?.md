@@ -39,5 +39,5 @@
 
 ## 4. Kết luận
 - Git và GitHub là 2 công cụ hỗ trợ quan trọng cho lập trình viên trong việc quản lý mã nguồn và cộng tác hiệu quả. Git là hệ thống kiểm soát phiên bản, giúp theo dõi các thay đổi mã nguồn của bạn theo thời gian. GitHub là dịch vụ lưu trữ kho mã nguồn sử dụng Git, giúp lưu trữ và cộng tác trên các dự án Git. 
-- Mặc dù cũng có nhiều công cụ hỗ trợ tương tự như Git/GitHub, tuy nhiên đây vẫn là công cụ được xem là phổ biến nhất, được đa số các doanh nghiệp và cá nhân tin dùng bởi kho lưu trữ có chứa rất nhiên mã nguồn mở xịn sò và cộng đồng những người sử dụng Git/GitHub cũng rất đông và hùng hậu. Điều này giúp ích rất nhiều khi mọi người gặp các vấn đề về Git/GitHub thì chỉ cần lên Google tìm kiếm một chút là đã ra hàng lời giải đáp của các anh em đã từng gặp vấn đề như bạn =))
+- Mặc dù cũng có nhiều công cụ hỗ trợ tương tự như Git/GitHub. Tuy nhiên, đây vẫn là công cụ được xem là phổ biến nhất, được đa số các doanh nghiệp và cá nhân tin dùng bởi kho lưu trữ có chứa rất nhiên mã nguồn mở xịn sò và cộng đồng những người sử dụng Git/GitHub cũng rất đông và hùng hậu. Điều này giúp ích rất nhiều khi mọi người gặp các vấn đề về Git/GitHub thì chỉ cần lên Google tìm kiếm một chút là đã ra hàng tá lời giải đáp của các anh em đã từng gặp vấn đề như bạn =))
 
