@@ -86,7 +86,8 @@ Các bạn có thể lựa chọn tùy theo nhu cầu của bản thân. Và ch�
 ![1-800x600](https://github.com/user-attachments/assets/f167192e-7511-458a-85c3-c5eca16db69c)
 
 
-
+### Chốt lại: Trông nhiều bước thế thôi chứ thật ra các bạn đa số chỉ cần bấm `Next` là oki rồi, so easy nhể =))
+### Chúc mọi người cài đặt thành công!!!
 
 ## 2. Trên MacOS
 ## 3. Trên Linux
