@@ -101,7 +101,7 @@ git branch -a
 ```
 git branch -M branch_name(main)
 ```
-- (Tạo và chuyển luôn sang nhánh mới) - Tạo một nhánh có tên “branch_name” và hợp nhất (merge) nó với nhánh chính.
+- Tạo và chuyển luôn sang nhánh mới - Tạo một nhánh có tên “branch_name” và hợp nhất (merge) nó với nhánh chính.
 ```
 git checkout -b branch_name
 ```
@@ -246,7 +246,7 @@ git clean -f <file_path>
 |`git branch`|Kiểm tra các nhánh hiện có ở local|
 |`git branch -a`|Kiểm tra các nhánh hiện có trên remote|
 |`git branch -M branch_name(main)`|Đổi tên nhánh chính|
-|`git checkout -b branch_name`|(Tạo và chuyển luôn sang nhánh mới) - Tạo một nhánh có tên “branch_mane” và hợp nhất (merge) nó với nhánh chính.|
+|`git checkout -b branch_name`|Tạo và chuyển luôn sang nhánh mới - Tạo một nhánh có tên “branch_mane” và hợp nhất (merge) nó với nhánh chính.|
 |`git branch -d branch name`|Xóa một nhánh tại local có tên: "branch_mane" (branch đã được hợp nhất (push) vào remote repository)|
 |`git branch -D branch_name`|Xóa một nhánh tại local có tên: "branch_mane" (branch đã commit nhưng chưa hợp nhất vào remote repository)|
 |`git checkout branch_name`|Chuyển nhánh|
