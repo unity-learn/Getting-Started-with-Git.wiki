@@ -1,3 +1,6 @@
+
+![63a5a57f67422](https://github.com/user-attachments/assets/46f3bba7-c95b-4614-aeb9-647292eb124f)
+
 Đầu tiên: Để có kho chứa GitHub bạn cần tạo tài khoản [GitHub](https://github.com/)
 # 1. Tạo repository trên GitHub
 - Đăng nhập vào GitHub sau khi bạn đã có tài khoản
