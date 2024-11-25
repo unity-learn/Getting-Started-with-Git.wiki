@@ -4,7 +4,7 @@
 Đầu tiên: Để có kho chứa GitHub bạn cần tạo tài khoản [GitHub](https://github.com/)
 # 1. Tạo repository trên GitHub
 - Đăng nhập vào GitHub sau khi bạn đã có tài khoản
-- Một số tùy chọn để tạo một repository mới trên GitHub
+- Một số tùy chọn để tạo một repository (repo) mới trên GitHub
 ![Screenshot 2024-11-25 104732](https://github.com/user-attachments/assets/29783ae4-0105-477a-be9c-0d4770cbecc7)
 - Nhập thông tin về repo như `repository name`, `public or private` repo này, ... Cuối cùng là bấm `Create repository` để tạo
 
@@ -16,7 +16,7 @@ Sau khi mình đã tạo xong repo mới, lúc này repo hoàn toàn trống r�
 
 ![Screenshot 2024-11-25 105457](https://github.com/user-attachments/assets/b1aec9c2-1310-43e3-bfd4-66bdc32a7645)
 
-Để kết nối repository trên GitHub (remote) với thư mục dự án tại máy tính của bạn (local) có thể làm theo các cách sau
+Để kết nối repo trên GitHub (remote) với thư mục dự án tại máy tính của bạn (local) có thể làm theo các cách sau
 
 ## Cách 1: 
 Clone trực tiếp repo vừa tạo về máy
@@ -31,7 +31,7 @@ Lúc này bạn đã clone repo trên GitHub về máy tính của bạn.
 ```
 git init
 ```
-Bây giờ tại thư mục dự án sẽ xuất hiện một file `.git` (hiểu đơn giản là file này dùng để liên kết giữa remote và local, có nên nếu xóa thì sẽ mất liên kết)
+Bây giờ tại thư mục dự án sẽ xuất hiện một file `.git` (hiểu đơn giản là file này dùng để liên kết giữa remote và local, nên nếu xóa thì sẽ mất liên kết)
 
 - Kết nối remote và local bằng lệnh
 ```
@@ -101,7 +101,7 @@ git branch -a
 ```
 git branch -M branch_name(main)
 ```
-- (Tạo và chuyển luôn sang nhánh mới) - Tạo một nhánh có tên “branch_mane” và hợp nhất (merge) nó với nhánh chính.
+- (Tạo và chuyển luôn sang nhánh mới) - Tạo một nhánh có tên “branch_name” và hợp nhất (merge) nó với nhánh chính.
 ```
 git checkout -b branch_name
 ```
