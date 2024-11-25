@@ -146,4 +146,28 @@ git pull origin
 ```
 Lệnh `pull` là sự kết hợp giữa lệnh `fetch` và `merge`
 
+### Rebase (Hợp nhất thay đổi)
+- Di chuyển về nhánh nhận sự hợp nhất (ví dụ là nhánh branch_mane1)
+```
+git checkout branch_mane1
+```
+- Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2)
+```
+git rebase branch_name2
+```
+
+So sánh giữa `Merge` và `Rebase`
+
+|Thuộc tính|Merge|Rebase|
+|:---------|:----|:-----|
+|Cách hoạt động|Tạo merge commit mới|Di chuyển commit lên đầu nhánh mục tiêu|
+|Lịch sử|Phân nhánh và có merge commit|Gọn gàng, tuyến tính|
+|Dễ theo dõi|Dễ thấy quá trình hợp nhất|Gọn nhưng khó thấy các nhánh ban đầu|
+|Xung đột|Dễ xử lý hơn|Có thể khó khăn nếu xung đột nhiều|
+|Khi nào dùng?|Khi làm việc nhóm, muốn giữ lịch sử đầy đủ|Khi muốn làm sạch lịch sử cá nhân|
+
+Tóm lại: 
+- Merge: Chỉ lấy nội dung commit cuối cùng của hai nhánh, tích hợp tạo thành commit mới. Các commit trước đó được giữ nguyên không thay đổi.
+- Rebase: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi).
+
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
