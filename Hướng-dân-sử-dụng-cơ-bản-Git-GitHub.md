@@ -183,4 +183,49 @@ git reset -hard <commit_id>
 ```
 git reset -sort <commit_id>
 ```
+### Discard
+- Bỏ thay đổi trong tracked files (file đã được theo dõi bởi Git)
+```
+git restore --source=HEAD --staged --worktree .
+```
+hoặc
+```
+git checkout -- .
+```
+Chỉ định một file cụ thể
+```
+git restore <file-path>
+```
+hoặc
+```
+git checkout -- <file_path>
+```
+Điều này sẽ khôi phục file về trạng thái cuối cùng trong commit gần nhất (HEAD), tất cả thay đổi trong các file đã sửa sẽ bị loại bỏ.
+- Bỏ staged changes (những file đã được `git add`)
+```
+git restore --staged .
+```
+Chỉ định một file cụ thể
+```
+git restore --staged <file_path>
+```
+Điều này chỉ loại bỏ trạng thái staged, các thay đổi vẫn tồn trại trong working directory.
+
+- Bỏ toàn bộ thay đổi trong cả staged và working directory
+```
+git reset --hard
+```
+Điều này sẽ khôi phục repo về trạng thái commit gần nhất (HEAD). Mọi thay đổi trong cả staged và working directory sẽ bị xóa hoàn toàn.
+Lưu ý: Khi sử dụng `git reset --hard` sẽ `xóa không thể khôi phục` những thay đổi chưa được commit, vì vậy hãy cân nhắc kỹ trước khi thực hiện.
+- Bỏ các file untracked (file chưa được add vào Git)
+```
+git clean -f
+```
+Chỉ định một file cụ thể
+```
+git clean -f <file_path>
+```
+Điều này sẽ xóa các file chưa được git theo dõi trong working directory. Bạn cũng có các tùy chọn thêm như `-d` (xóa cả các thư mục untracked) và `-n` (hiển thị những gì sẽ bị xóa mà không thực sự xóa).
+
+
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
