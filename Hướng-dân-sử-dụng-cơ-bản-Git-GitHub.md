@@ -1,5 +1,5 @@
 Đầu tiên: Để có kho chứa GitHub bạn cần tạo tài khoản [GitHub](https://github.com/)
-## 1. Tạo repository trên GitHub
+# 1. Tạo repository trên GitHub
 - Đăng nhập vào GitHub sau khi bạn đã có tài khoản
 - Một số tùy chọn để tạo một repository mới trên GitHub
 ![Screenshot 2024-11-25 104732](https://github.com/user-attachments/assets/29783ae4-0105-477a-be9c-0d4770cbecc7)
@@ -8,14 +8,14 @@
 ![Screenshot 2024-11-25 105014](https://github.com/user-attachments/assets/75aaf3e5-cee8-4eb1-921a-8851daf1c946)
 
 
-## 2. Kết nối repository với local
+# 2. Kết nối repository với local
 Sau khi mình đã tạo xong repo mới, lúc này repo hoàn toàn trống rỗng
 
 ![Screenshot 2024-11-25 105457](https://github.com/user-attachments/assets/b1aec9c2-1310-43e3-bfd4-66bdc32a7645)
 
 Để kết nối repository trên GitHub (remote) với thư mục dự án tại máy tính của bạn (local) có thể làm theo các cách sau
 
-### Cách 1: 
+## Cách 1: 
 Clone trực tiếp repo vừa tạo về máy
 - Mở terminal tại thư mục dự bạn muốn đặt dự án và chạy lệnh
 ```
@@ -23,7 +23,7 @@ git clone <url>
 ```
 Lúc này bạn đã clone repo trên GitHub về máy tính của bạn.
 
-### Cách 2: 
+## Cách 2: 
 - Nếu bạn đã có thử mục dự án, tại thư mục này mở terminal và chạy lệnh
 ```
 git init
@@ -35,24 +35,24 @@ Bây giờ tại thư mục dự án sẽ xuất hiện một file `.git` (hiể
 git remote add <remote_name> <url>
 ```
 
-## 3. Thao tác bằng một số lệnh cơ bản
-### Kiểm tra phiên bản git
+# 3. Thao tác bằng một số lệnh cơ bản
+## 1. Kiểm tra phiên bản git
 ```
 git --version
 // or
 git --v
 ```
-### Định cấu hình
+## 2. Định cấu hình
 ```
 git config --g user.name "name"
 git config --g user.email "email"
 
 ```
-### Kiểm tra trạng thái kho lưu trữ
+## 3. Kiểm tra trạng thái kho lưu trữ
 ```
 git status
 ```
-### Thêm những thay đổi để thực hiện commit
+## 4. Thêm những thay đổi để thực hiện commit
 - chỉ định tệp cụ thể
 ```
 git add <tên tệp>
@@ -64,11 +64,11 @@ git add .
 // or
 git add --all
 ```
-### Commit (Cam kết)
+## 5. Commit (Cam kết)
 ```
 git commit -m "nội dung commit"
 ```
-### Push (đẩy các thay đổi lên remote)
+## 6. Push (đẩy các thay đổi lên remote)
 - Đẩy toàn bộ thay đổi lên remote
 ```
 git push
@@ -81,11 +81,11 @@ git push -u origin branch_name
 ```
 git push -d origin branch_mane
 ```
-### Xem lịch sử làm việc với git
+## 7. Xem lịch sử làm việc với git
 ```
 git log
 ```
-### Thao tác với branch (nhánh)
+## 8. Thao tác với branch (nhánh)
 - Kiểm tra các nhánh hiện có ở local
 ```
 git branch
@@ -110,7 +110,7 @@ git branch -d branch name
 ```
 git branch -D branch_name
 ```
-### Checkout
+## 9. Checkout
 - Chuyển nhánh
 ```
 git checkout branch_name
@@ -120,7 +120,7 @@ git checkout branch_name
 git fetch origin
 ```
 Điều này cho phép `Cập Nhật` để xem những thay đổi trên GitHub của bạn. Khi thực hiện Fetch thì những nội dung ở local không bị thay đổi gì.
-### Merge (kết hợp nhánh hiện tại, với một nhánh được chỉ định)
+## 10. Merge (kết hợp nhánh hiện tại, với một nhánh được chỉ định)
 - Trước tiên bạn cần di chuyển về branch cần hợp nhất (ví dụ là branch_name1) (sử dụng lệnh checkout)
 ```
 git checkout branch_name1
@@ -131,7 +131,7 @@ git merge branch_name2
 ```
 Điều này có nghĩa bạn vừa thực hiện hợp nhất nhánh branch_name2 vào nhánh branch_name1 
 
-### Pull (Keo hết sự thay đổi về local)
+## 11. Pull (Keo hết sự thay đổi về local)
 - Kéo tất cả các thay đổi từ branch_mane về local
 ```
 git pull
@@ -146,7 +146,7 @@ git pull origin
 ```
 Lệnh `pull` là sự kết hợp giữa lệnh `fetch` và `merge`
 
-### Rebase (Hợp nhất thay đổi)
+## 12. Rebase (Hợp nhất thay đổi)
 - Di chuyển về nhánh nhận sự hợp nhất (ví dụ là nhánh branch_mane1)
 ```
 git checkout branch_mane1
@@ -170,7 +170,7 @@ Tóm lại:
 - Merge: Chỉ lấy nội dung commit cuối cùng của hai nhánh, tích hợp tạo thành commit mới. Các commit trước đó được giữ nguyên không thay đổi.
 - Rebase: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi).
 
-### Revert
+## 13. Revert
 - Tạo commit đảo ngược commit có commit_id được chọn
 ```
 git revert <commit_id>
@@ -228,4 +228,4 @@ git clean -f <file_path>
 Điều này sẽ xóa các file chưa được git theo dõi trong working directory. Bạn cũng có các tùy chọn thêm như `-d` (xóa cả các thư mục untracked) và `-n` (hiển thị những gì sẽ bị xóa mà không thực sự xóa).
 
 
-## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
+# 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
