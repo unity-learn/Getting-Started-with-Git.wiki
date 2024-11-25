@@ -227,6 +227,13 @@ git clean -f <file_path>
 ```
 Điều này sẽ xóa các file chưa được git theo dõi trong working directory. Bạn cũng có các tùy chọn thêm như `-d` (xóa cả các thư mục untracked) và `-n` (hiển thị những gì sẽ bị xóa mà không thực sự xóa).
 
+## Bảng tổng hợp
+|Commands|Descriptions|
+|:-------|:-----------|
+|`git --version` or `git --v`|Kiểm tra phiên bản git|
+|`git config --g user.name "name"` <br> `git config --g user.email "email"`|Định cấu hình|
+|`git status`|Kiểm tra trạng thái kho lưu trữ|
+|`git add <file_path>`|Thêm têp thay đổi để thực hiện commit|
 
 # 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
 - [GitHub Desktop](https://github.com/apps/desktop)
