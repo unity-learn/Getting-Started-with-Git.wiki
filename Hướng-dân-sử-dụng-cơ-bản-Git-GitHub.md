@@ -55,7 +55,7 @@ git status
 ## 4. Thêm những thay đổi để thực hiện commit
 - chỉ định tệp cụ thể
 ```
-git add <tên tệp>
+git add <file_path>
 ```
 Ví dụ: Bạn vừa thêm index.html vào dự án thì lệnh sẽ là `git add index.html`
 - Thêm tất cả những thay đổi
@@ -230,10 +230,39 @@ git clean -f <file_path>
 ## Bảng tổng hợp
 |Commands|Descriptions|
 |:-------|:-----------|
-|`git --version` or `git --v`|Kiểm tra phiên bản git|
+|`git --version` <br> or `git --v`|Kiểm tra phiên bản git|
 |`git config --g user.name "name"` <br> `git config --g user.email "email"`|Định cấu hình|
 |`git status`|Kiểm tra trạng thái kho lưu trữ|
 |`git add <file_path>`|Thêm têp thay đổi để thực hiện commit|
+|`git add .` or `git add --add`|Thêm tất cả những thay đổi để thực hiện commit|
+|`git commit -m "nội dung commit"`|Commit những thay đổi đã thêm|
+|`git push`|Đẩy toàn bộ thay đổi lên remote|
+|`git push -u origin branch_name`|Đẩy branch vào remote|
+|`git push -d origin branch_mane`|Xóa một branch trên remote|
+|`git log`|Xem lịch sử làm việc với git|
+|`git branch`|Kiểm tra các nhánh hiện có ở local|
+|`git branch -a`|Kiểm tra các nhánh hiện có trên remote|
+|`git branch -M branch_name(main)`|Đổi tên nhánh chính|
+|`git checkout -b branch_name`|(Tạo và chuyển luôn sang nhánh mới) - Tạo một nhánh có tên “branch_mane” và hợp nhất (merge) nó với nhánh chính.|
+|`git branch -d branch name`|Xóa một nhánh tại local có tên: "branch_mane" (branch đã được hợp nhất (push) vào remote repository)|
+|`git branch -D branch_name`|Xóa một nhánh tại local có tên: "branch_mane" (branch đã commit nhưng chưa hợp nhất vào remote repository)|
+|`git checkout branch_name`|Chuyển nhánh|
+|`git fetch origin`|Cập Nhật để xem những thay đổi trên GitHub của bạn. Khi thực hiện Fetch thì những nội dung ở local không bị thay đổi gì.|
+|`git merge branch_name2`|Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2 với nhánh hiện tại)|
+|`git pull`|Kéo tất cả các thay đổi từ branch_mane về local|
+|`git pull origin main`|Kéo tất cả các thay đổi từ main về local|
+|`git pull origin`|Kéo tất cả các thay đổi từ remote vào branch bạn đang làm việc|
+|`git rebase branch_name2`| Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2 với nhánh hiện tại) <br> (Lưu ý: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi)|
+|`git revert <commit_id>`|Tạo commit đảo ngược commit có commit_id được chọn|
+|`git reset -hard <commit_id>`|Xoá toàn bộ các commit trước đó, đưa branch về trạng thái của commit_id được chọn|
+|`git reset -sort <commit_id>`|Đưa branch về trạng thái của commit_id được chọn. Giữ nguyên tất cả thay đổi của file và các thay đổi ở stage. (Được khuyến khích sử dụng)|
+|`git restore --source=HEAD --staged --worktree .` <br> or `git checkout -- .`|Bỏ toàn bộ thay đổi trong tracked files (file đã được theo dõi bởi Git)|
+|`git restore <file-path>` <br> or `git checkout -- <file_path>`|Bỏ thay đổi file được chỉ định trong tracked files (file đã được theo dõi bởi Git)|
+|`git restore --staged .`|Bỏ staged changes (những file đã được git add)|
+|`git restore --staged <file_path>`|Bỏ staged changes file được chỉ định (file đã được git add)|
+|`git reset --hard`|Bỏ toàn bộ thay đổi trong cả staged và working directory|
+|`git clean -f`|Bỏ các file untracked (file chưa được add vào Git)|
+|`git clean -f <file_path>`|Bỏ file untracked được chỉ định (file chưa được add vào Git)|
 
 # 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
 - [GitHub Desktop](https://github.com/apps/desktop)
