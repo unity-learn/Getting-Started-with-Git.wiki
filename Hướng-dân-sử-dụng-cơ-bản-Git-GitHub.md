@@ -81,5 +81,69 @@ git push -u origin branch_name
 ```
 git push -d origin branch_mane
 ```
+### Xem lịch sử làm việc với git
+```
+git log
+```
+### Thao tác với branch (nhánh)
+- Kiểm tra các nhánh hiện có ở local
+```
+git branch
+```
+- Kiểm tra các nhánh hiện có trên remote
+```
+git branch -a
+```
+- Đổi tên nhánh chính
+```
+git branch -M branch_name(main)
+```
+- (Tạo và chuyển luôn sang nhánh mới) - Tạo một nhánh có tên “branch_mane” và hợp nhất (merge) nó với nhánh chính.
+```
+git checkout -b branch_name
+```
+- Xóa một nhánh tại local có tên: "branch_mane" (branch đã được hợp nhất (push) vào remote repository)
+```
+git branch -d branch name
+```
+- Xóa một nhánh tại local có tên: "branch_mane" (branch đã commit nhưng chưa hợp nhất vào remote repository)
+```
+git branch -D branch_name
+```
+### Checkout
+- Chuyển nhánh
+```
+git checkout branch_name
+```
+### Fetch (Lấy code từ remote về local nhưng chưa merge)
+```
+git fetch origin
+```
+Điều này cho phép `Cập Nhật` để xem những thay đổi trên GitHub của bạn. Khi thực hiện Fetch thì những nội dung ở local không bị thay đổi gì.
+### Merge (kết hợp nhánh hiện tại, với một nhánh được chỉ định)
+- Trước tiên bạn cần di chuyển về branch cần hợp nhất (ví dụ là branch_name1) (sử dụng lệnh checkout)
+```
+git checkout branch_name1
+```
+- Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2)
+```
+git merge branch_name2
+```
+Điều này có nghĩa bạn vừa thực hiện hợp nhất nhánh branch_name2 vào nhánh branch_name1 
+
+### Pull (Keo hết sự thay đổi về local)
+- Kéo tất cả các thay đổi từ branch_mane về local
+```
+git pull
+``` 
+- Kéo tất cả các thay đổi từ main về local
+```
+git pull origin main
+```
+- Kéo tất cả các thay đổi từ remote vào branch bạn đang làm việc
+```
+git pull origin
+```
+Lệnh `pull` là sự kết hợp giữa lệnh `fetch` và `merge`
 
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
