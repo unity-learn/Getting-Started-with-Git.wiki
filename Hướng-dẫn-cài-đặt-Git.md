@@ -85,6 +85,13 @@ Các bạn có thể lựa chọn tùy theo nhu cầu của bản thân. Và ch�
 
 ![1-800x600](https://github.com/user-attachments/assets/f167192e-7511-458a-85c3-c5eca16db69c)
 
+Bây giờ hãy mở terminal lên và nhập lệnh 
+```
+git --version
+```
+nếu kết quả trả về version git bạn vừa cài là đã thành công rồi.
+
+![Screenshot 2024-11-25 101548](https://github.com/user-attachments/assets/2a217c60-4363-42a4-bfd5-7e172006781b)
 
 ### Chốt lại: Trông nhiều bước thế thôi chứ thật ra các bạn đa số chỉ cần bấm `Next` là oki rồi, so easy nhể =))
 ### Chúc mọi người cài đặt thành công!!!
