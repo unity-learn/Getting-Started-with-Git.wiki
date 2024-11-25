@@ -36,5 +36,50 @@ git remote add <remote_name> <url>
 ```
 
 ## 3. Thao tác bằng một số lệnh cơ bản
+### Kiểm tra phiên bản git
+```
+git --version
+// or
+git --v
+```
+### Định cấu hình
+```
+git config --g user.name "name"
+git config --g user.email "email"
+
+```
+### Kiểm tra trạng thái kho lưu trữ
+```
+git status
+```
+### Thêm những thay đổi để thực hiện commit
+- chỉ định tệp cụ thể
+```
+git add <tên tệp>
+```
+Ví dụ: Bạn vừa thêm index.html vào dự án thì lệnh sẽ là `git add index.html`
+- Thêm tất cả những thay đổi
+```
+git add .
+// or
+git add --all
+```
+### Commit (Cam kết)
+```
+git commit -m "nội dung commit"
+```
+### Push (đẩy các thay đổi lên remote)
+- Đẩy toàn bộ thay đổi lên remote
+```
+git push
+```
+- Đẩy branch vào remote
+```
+git push -u origin branch_name
+```
+- Xóa một branch trên remote
+```
+git push -d origin branch_mane
+```
 
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
