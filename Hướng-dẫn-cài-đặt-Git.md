@@ -112,3 +112,12 @@ sudo port install git
 
 Cuối cùng hãy dùng lệnh `git --version` để kiểm tra xem quá trình cài đặt đã thành công chưa nhé!
 ## 3. Trên Linux
+
+###  Nếu bạn đang sử dụng Fedora (hoặc bất kỳ bản phân phối nào có liên quan chặt chẽ đến RPM, chẳng hạn như RHEL hoặc CentOS), bạn có thể sử dụng `dnf`
+```
+sudo dnf install git-all
+```
+### Nếu bạn đang sử dụng bản phân phối dựa trên Debian, chẳng hạn như Ubuntu, hãy thử `apt`:
+```
+sudo apt install git-all
+```
