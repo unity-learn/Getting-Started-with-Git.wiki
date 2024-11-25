@@ -97,4 +97,18 @@ nếu kết quả trả về version git bạn vừa cài là đã thành công 
 ### Chúc mọi người cài đặt thành công!!!
 
 ## 2. Trên MacOS
+### Cách 1: Sử dụng [homebrew](https://brew.sh/)
+- Cài `homebrew` nếu chưa có.
+- Mở terminal và nhập lệnh
+```
+brew install git
+```
+### Cách 2: Sử dụng [MacPorts](https://www.macports.org/)
+- Cài `MacPorts` nếu chưa có
+- Mở terminal và nhập lệnh
+```
+sudo port install git
+```
+
+Cuối cùng hãy dùng lệnh `git --version` để kiểm tra xem quá trình cài đặt đã thành công chưa nhé!
 ## 3. Trên Linux
