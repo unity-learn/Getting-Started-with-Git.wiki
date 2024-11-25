@@ -170,4 +170,6 @@ Tóm lại:
 - Merge: Chỉ lấy nội dung commit cuối cùng của hai nhánh, tích hợp tạo thành commit mới. Các commit trước đó được giữ nguyên không thay đổi.
 - Rebase: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi).
 
+### Revert
+
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
