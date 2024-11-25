@@ -183,7 +183,7 @@ git reset -hard <commit_id>
 ```
 git reset -sort <commit_id>
 ```
-### Discard
+## 14. Discard
 - Bỏ thay đổi trong tracked files (file đã được theo dõi bởi Git)
 ```
 git restore --source=HEAD --staged --worktree .
