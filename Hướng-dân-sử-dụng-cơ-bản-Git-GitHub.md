@@ -173,6 +173,8 @@ Tóm lại:
 - Merge: Chỉ lấy nội dung commit cuối cùng của hai nhánh, tích hợp tạo thành commit mới. Các commit trước đó được giữ nguyên không thay đổi.
 - Rebase: Lấy code từ branch_name2, từ những commit ở branch_name2 tích hợp đồng thời tái tạo lại commit mới ở branch_name1 (Các commit đã tồn tại bị bỏ đi).
 
+![1_5twpqLFgPdqcqrg1wvGKKg](https://github.com/user-attachments/assets/9763b19f-f862-4854-a7df-4b51eaf45811)
+
 ## 14. Revert
 - Tạo commit đảo ngược commit có commit_id được chọn
 ```
