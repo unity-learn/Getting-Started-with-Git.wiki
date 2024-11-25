@@ -229,3 +229,8 @@ git clean -f <file_path>
 
 
 # 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
+- [GitHub Desktop](https://github.com/apps/desktop)
+- [Sourcetree](https://www.sourcetreeapp.com/)
+- [Fork](https://git-fork.com/)
+- Các IDE cũng đều có tích hợp sẵn git như JetBrain Rider, VisualStudio, VSCode,...
+Tất cả các công cụ trên đều là những ứng dụng Git GUI để giúp cho người dùng tương tác dễ dàng với Git hơn.
