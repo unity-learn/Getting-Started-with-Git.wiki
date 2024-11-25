@@ -9,5 +9,32 @@
 
 
 ## 2. Kết nối repository với local
+Sau khi mình đã tạo xong repo mới, lúc này repo hoàn toàn trống rỗng
+
+![Screenshot 2024-11-25 105457](https://github.com/user-attachments/assets/b1aec9c2-1310-43e3-bfd4-66bdc32a7645)
+
+Để kết nối repository trên GitHub (remote) với thư mục dự án tại máy tính của bạn (local) có thể làm theo các cách sau
+
+### Cách 1: 
+Clone trực tiếp repo vừa tạo về máy
+- Mở terminal tại thư mục dự bạn muốn đặt dự án và chạy lệnh
+```
+git clone <url>
+```
+Lúc này bạn đã clone repo trên GitHub về máy tính của bạn.
+
+### Cách 2: 
+- Nếu bạn đã có thử mục dự án, tại thư mục này mở terminal và chạy lệnh
+```
+git init
+```
+Bây giờ tại thư mục dự án sẽ xuất hiện một file `.git` (hiểu đơn giản là file này dùng để liên kết giữa remote và local, có nên nếu xóa thì sẽ mất liên kết)
+
+- Kết nối remote và local bằng lệnh
+```
+git remote add <remote_name> <url>
+```
+
 ## 3. Thao tác bằng một số lệnh cơ bản
+
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
