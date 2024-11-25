@@ -105,11 +105,11 @@ git branch -M branch_name(main)
 ```
 git checkout -b branch_name
 ```
-- Xóa một nhánh tại local có tên: "branch_mane" (branch đã được hợp nhất (push) vào remote repository)
+- Xóa một nhánh tại local có tên: "branch_name" (branch đã được hợp nhất (push) vào remote repository)
 ```
 git branch -d branch name
 ```
-- Xóa một nhánh tại local có tên: "branch_mane" (branch đã commit nhưng chưa hợp nhất vào remote repository)
+- Xóa một nhánh tại local có tên: "branch_name" (branch đã commit nhưng chưa hợp nhất vào remote repository)
 ```
 git branch -D branch_name
 ```
@@ -134,8 +134,8 @@ git merge branch_name2
 ```
 Điều này có nghĩa bạn vừa thực hiện hợp nhất nhánh branch_name2 vào nhánh branch_name1 
 
-## 12. Pull (Keo hết sự thay đổi về local)
-- Kéo tất cả các thay đổi từ branch_mane về local
+## 12. Pull (Kéo hết sự thay đổi về local)
+- Kéo tất cả các thay đổi từ branch_name về local
 ```
 git pull
 ``` 
@@ -150,9 +150,9 @@ git pull origin
 Lệnh `pull` là sự kết hợp giữa lệnh `fetch` và `merge`
 
 ## 13. Rebase (Hợp nhất thay đổi)
-- Di chuyển về nhánh nhận sự hợp nhất (ví dụ là nhánh branch_mane1)
+- Di chuyển về nhánh nhận sự hợp nhất (ví dụ là nhánh branch_name1)
 ```
-git checkout branch_mane1
+git checkout branch_name1
 ```
 - Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2)
 ```
@@ -171,7 +171,7 @@ So sánh giữa `Merge` và `Rebase`
 
 Tóm lại: 
 - Merge: Chỉ lấy nội dung commit cuối cùng của hai nhánh, tích hợp tạo thành commit mới. Các commit trước đó được giữ nguyên không thay đổi.
-- Rebase: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi).
+- Rebase: Lấy code từ branch_name2, từ những commit ở branch_name2 tích hợp đồng thời tái tạo lại commit mới ở branch_name1 (Các commit đã tồn tại bị bỏ đi).
 
 ## 14. Revert
 - Tạo commit đảo ngược commit có commit_id được chọn
@@ -236,26 +236,26 @@ git clean -f <file_path>
 |`git --version` <br> or `git --v`|Kiểm tra phiên bản git|
 |`git config --g user.name "name"` <br> `git config --g user.email "email"`|Định cấu hình|
 |`git status`|Kiểm tra trạng thái kho lưu trữ|
-|`git add <file_path>`|Thêm têp thay đổi để thực hiện commit|
+|`git add <file_path>`|Thêm tệp thay đổi để thực hiện commit|
 |`git add .` or `git add --add`|Thêm tất cả những thay đổi để thực hiện commit|
 |`git commit -m "nội dung commit"`|Commit những thay đổi đã thêm|
 |`git push`|Đẩy toàn bộ thay đổi lên remote|
 |`git push -u origin branch_name`|Đẩy branch vào remote|
-|`git push -d origin branch_mane`|Xóa một branch trên remote|
+|`git push -d origin branch_name`|Xóa một branch trên remote|
 |`git log`|Xem lịch sử làm việc với git|
 |`git branch`|Kiểm tra các nhánh hiện có ở local|
 |`git branch -a`|Kiểm tra các nhánh hiện có trên remote|
 |`git branch -M branch_name(main)`|Đổi tên nhánh chính|
-|`git checkout -b branch_name`|Tạo và chuyển luôn sang nhánh mới - Tạo một nhánh có tên “branch_mane” và hợp nhất (merge) nó với nhánh chính.|
-|`git branch -d branch name`|Xóa một nhánh tại local có tên: "branch_mane" (branch đã được hợp nhất (push) vào remote repository)|
-|`git branch -D branch_name`|Xóa một nhánh tại local có tên: "branch_mane" (branch đã commit nhưng chưa hợp nhất vào remote repository)|
+|`git checkout -b branch_name`|Tạo và chuyển luôn sang nhánh mới - Tạo một nhánh có tên “branch_name” và hợp nhất (merge) nó với nhánh chính.|
+|`git branch -d branch name`|Xóa một nhánh tại local có tên: "branch_name" (branch đã được hợp nhất (push) vào remote repository)|
+|`git branch -D branch_name`|Xóa một nhánh tại local có tên: "branch_name" (branch đã commit nhưng chưa hợp nhất vào remote repository)|
 |`git checkout branch_name`|Chuyển nhánh|
 |`git fetch origin`|Cập Nhật để xem những thay đổi trên GitHub của bạn. Khi thực hiện Fetch thì những nội dung ở local không bị thay đổi gì.|
 |`git merge branch_name2`|Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2 với nhánh hiện tại)|
-|`git pull`|Kéo tất cả các thay đổi từ branch_mane về local|
+|`git pull`|Kéo tất cả các thay đổi từ branch_name về local|
 |`git pull origin main`|Kéo tất cả các thay đổi từ main về local|
 |`git pull origin`|Kéo tất cả các thay đổi từ remote vào branch bạn đang làm việc|
-|`git rebase branch_name2`| Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2 với nhánh hiện tại) <br> (Lưu ý: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi)|
+|`git rebase branch_name2`| Hợp nhất (ví dụ nhánh chỉ định hợp nhất là branch_name2 với nhánh hiện tại) <br> (Lưu ý: Lấy code từ branch_name2, từ những commit ở branch_name2 tích hợp đồng thời tái tạo lại commit mới ở branch_name1 (Các commit đã tồn tại bị bỏ đi)|
 |`git revert <commit_id>`|Tạo commit đảo ngược commit có commit_id được chọn|
 |`git reset -hard <commit_id>`|Xoá toàn bộ các commit trước đó, đưa branch về trạng thái của commit_id được chọn|
 |`git reset -sort <commit_id>`|Đưa branch về trạng thái của commit_id được chọn. Giữ nguyên tất cả thay đổi của file và các thay đổi ở stage. (Được khuyến khích sử dụng)|
