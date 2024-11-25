@@ -171,5 +171,16 @@ Tóm lại:
 - Rebase: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi).
 
 ### Revert
-
+- Tạo commit đảo ngược commit có commit_id được chọn
+```
+git revert <commit_id>
+```
+- Xoá toàn bộ các commit trước đó, đưa branch về trạng thái của commit_id được chọn
+```
+git reset -hard <commit_id>
+```
+- Đưa branch về trạng thái của commit_id được chọn. Giữ nguyên tất cả thay đổi của file và các thay đổi ở stage. (Được khuyến khích sử dụng)
+```
+git reset -sort <commit_id>
+```
 ## 4. Một số công cụ hỗ trợ việc sử dụng git thay cho lệnh
