@@ -115,12 +115,12 @@ git branch -D branch_name
 ```
 git checkout branch_name
 ```
-### Fetch (Lấy code từ remote về local nhưng chưa merge)
+## 10. Fetch (Lấy code từ remote về local nhưng chưa merge)
 ```
 git fetch origin
 ```
 Điều này cho phép `Cập Nhật` để xem những thay đổi trên GitHub của bạn. Khi thực hiện Fetch thì những nội dung ở local không bị thay đổi gì.
-## 10. Merge (kết hợp nhánh hiện tại, với một nhánh được chỉ định)
+## 11. Merge (kết hợp nhánh hiện tại, với một nhánh được chỉ định)
 - Trước tiên bạn cần di chuyển về branch cần hợp nhất (ví dụ là branch_name1) (sử dụng lệnh checkout)
 ```
 git checkout branch_name1
@@ -131,7 +131,7 @@ git merge branch_name2
 ```
 Điều này có nghĩa bạn vừa thực hiện hợp nhất nhánh branch_name2 vào nhánh branch_name1 
 
-## 11. Pull (Keo hết sự thay đổi về local)
+## 12. Pull (Keo hết sự thay đổi về local)
 - Kéo tất cả các thay đổi từ branch_mane về local
 ```
 git pull
@@ -146,7 +146,7 @@ git pull origin
 ```
 Lệnh `pull` là sự kết hợp giữa lệnh `fetch` và `merge`
 
-## 12. Rebase (Hợp nhất thay đổi)
+## 13. Rebase (Hợp nhất thay đổi)
 - Di chuyển về nhánh nhận sự hợp nhất (ví dụ là nhánh branch_mane1)
 ```
 git checkout branch_mane1
@@ -170,7 +170,7 @@ Tóm lại:
 - Merge: Chỉ lấy nội dung commit cuối cùng của hai nhánh, tích hợp tạo thành commit mới. Các commit trước đó được giữ nguyên không thay đổi.
 - Rebase: Lấy code từ branch_mane2, từ những commit ở branch_mane2 tích hợp đồng thời tái tạo lại commit mới ở branch_mane1 (Các commit đã tồn tại bị bỏ đi).
 
-## 13. Revert
+## 14. Revert
 - Tạo commit đảo ngược commit có commit_id được chọn
 ```
 git revert <commit_id>
@@ -183,7 +183,7 @@ git reset -hard <commit_id>
 ```
 git reset -sort <commit_id>
 ```
-## 14. Discard
+## 15. Discard
 - Bỏ thay đổi trong tracked files (file đã được theo dõi bởi Git)
 ```
 git restore --source=HEAD --staged --worktree .
